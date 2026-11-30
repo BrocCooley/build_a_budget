@@ -133,6 +133,30 @@ table{border-collapse:collapse;width:100%;font-size:15px;margin:4px 0 14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
 td.n,th.n{text-align:right;font-family:var(--mono)}
 tr.hl td{background:#fff3c4}
+.mapswitch{display:inline-flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;margin:0 0 10px}
+.mapswitch button{font:600 15px/1 var(--sans);border:0;background:transparent;color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;min-height:40px}
+.mapswitch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.panel .stat.pov b{color:#263b63}
+.pstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 16px}
+.pstat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pstat b{display:block;font:800 30px/1.1 var(--mono);color:var(--accent-deep)}
+.pstat.hi b{color:#17513d}
+.pstat span{font-size:14px;color:var(--muted);line-height:1.4}
+.scatter-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 8px 6px;position:relative;max-width:760px}
+#scatter{display:block;width:100%;height:auto;overflow:visible}
+#scatter .grid{stroke:var(--line);stroke-width:1}
+#scatter .axis{stroke:var(--muted);stroke-width:1}
+#scatter .tick{font:12px var(--mono);fill:var(--muted)}
+#scatter .atitle{font:600 13px var(--sans);fill:var(--muted)}
+#scatter .trend{stroke:var(--muted);stroke-width:2;stroke-dasharray:6 5;opacity:.8}
+#scatter .dot{cursor:pointer;outline:none}
+#scatter .hit{fill:transparent}
+#scatter .mk{fill:var(--accent);fill-opacity:.85;stroke:var(--card);stroke-width:2}
+#scatter .dot.hl .mk{fill:#c9a227;fill-opacity:1;stroke:var(--ink);stroke-width:2}
+#scatter .dot:hover .mk,#scatter .dot:focus .mk,#scatter .dot.sel .mk{stroke:var(--ink);stroke-width:2.5}
+#scatter .dl{font:700 12px var(--mono);fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3px;pointer-events:none}
+.small-note{font-size:14px;max-width:68ch;margin:10px 0 0}
+@media (max-width:640px){.pstats{grid-template-columns:1fr}.pstat b{font-size:26px}}
 
 /* ---------- Game ---------- */
 .game-frame{display:block;width:100%;max-width:480px;height:860px;border:1px solid var(--line);border-radius:18px;background:#f3efe6;box-shadow:0 18px 40px -26px rgba(0,0,0,.45)}

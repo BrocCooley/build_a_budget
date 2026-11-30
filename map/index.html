@@ -13,17 +13,21 @@
   <div class="page-head">
     <p class="kicker">Map · 2022–2024 average</p>
     <h1>Food insecurity by state</h1>
-    <p class="lede">Percent of households that were food insecure, averaged over 2022–2024. Hover over a state, tap it on a phone, or use the menu to see its numbers. Minnesota is outlined in gold.</p>
+    <p class="lede">Percent of households that were food insecure, averaged over 2022–2024. Hover over a state, tap it on a phone, or use the menu to see its numbers. Switch the map to poverty to compare. Minnesota is outlined in gold.</p>
   </div>
 
   <div class="map-layout">
     <div>
+      <div class="mapswitch" id="mapSwitch" role="group" aria-label="Color the map by" hidden>
+        <button type="button" data-mode="food" aria-pressed="true">Food insecurity</button>
+        <button type="button" data-mode="pov" aria-pressed="false">Poverty</button>
+      </div>
       <div class="map-box" id="mapBox">
         <svg id="usmap" viewBox="0 0 975 610" role="group" aria-label="Map of U.S. states colored by food insecurity rate. Each state can be focused with the Tab key."></svg>
         <div class="tip" id="tip" aria-hidden="true"></div>
         <div class="legend" id="legend" aria-label="Legend"></div>
       </div>
-      <span class="cite">Data: (USDA ERS, 2025). State figures are 3-year averages, 2022–2024. Boundaries: (U.S. Census Bureau, 2017).</span>
+      <span class="cite" id="mapCite">Data: (USDA ERS, 2025). State figures are 3-year averages, 2022–2024. Boundaries: (U.S. Census Bureau, 2017).</span>
       <div class="callouts" id="callouts"></div>
     </div>
 
@@ -37,8 +41,21 @@
   <details class="table">
     <summary>View all states as a table</summary>
     <div id="tableWrap"></div>
-    <span class="cite" style="margin-bottom:12px">(USDA ERS, 2025). Margins of error are at 90% confidence. "Food insecurity different from U.S.?" is the ERS test of statistical significance at 90% confidence.</span>
+    <span class="cite" style="margin-bottom:12px">(USDA ERS, 2025); poverty: (U.S. Census Bureau SAIPE, via FRED, 2025). Margins of error are at 90% confidence. "Food insecurity different from U.S.?" is the ERS test of statistical significance at 90% confidence.</span>
   </details>
+
+  <section class="section" id="povSection" aria-labelledby="povTitle" hidden>
+    <p class="kicker">Compare · 2022–2024 average</p>
+    <h2 id="povTitle">Poverty and food insecurity, state by state</h2>
+    <p class="lede">Each dot is a state. Further right means a larger share of people below the poverty line. Higher up means a larger share of households that were food insecure. The line shows the overall trend. Hover over or tap a dot to see the state.</p>
+    <div class="pstats" id="povStats"></div>
+    <div class="scatter-box" id="scatterBox">
+      <svg id="scatter" viewBox="0 0 640 420" role="group" aria-label="Scatter chart of U.S. states: poverty rate across, food insecurity rate up. Each dot can be focused with the Tab key."></svg>
+      <div class="tip" id="stip" aria-hidden="true"></div>
+    </div>
+    <p class="muted small-note">Poverty counts people; food insecurity counts households. A chart like this shows that the two rise together across states. On its own, it does not prove that one causes the other.</p>
+    <span class="cite">Food insecurity: (USDA ERS, 2025). Poverty: percent of people of all ages below the poverty line, (U.S. Census Bureau SAIPE, via FRED, 2025). Both are 3-year averages, 2022–2024. The full numbers are in the table above.</span>
+  </section>
 
   <section class="section">
     <h2>What should you notice?</h2>

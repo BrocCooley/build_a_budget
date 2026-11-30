@@ -170,5 +170,7 @@ window.WORKS_CITED = [
 
   { "text":"\"Food Shelf Visits Hit All-Time High in 2025.\" *The Food Group*, 8 Apr. 2026, www.thefoodgroupmn.org/food-shelf-visits-hit-all-time-high-in-2025/.","url":"https://www.thefoodgroupmn.org/food-shelf-visits-hit-all-time-high-in-2025/","usedIn":"Game (food shelf: 9 million visits; about a five-day supply per visit, often twice a month)" },
 
-  { "text":"\"Minnesotans Make 9 Million Visits to Food Shelves in 2025.\" *MPR News*, 18 Mar. 2026, www.mprnews.org/story/2026/03/18/minnesotans-made-9-million-visits-to-food-shelves-in-2025.","url":"https://www.mprnews.org/story/2026/03/18/minnesotans-made-9-million-visits-to-food-shelves-in-2025","usedIn":"Game (83% of regular food shelf users visit more than once a month)" }
+  { "text":"\"Minnesotans Make 9 Million Visits to Food Shelves in 2025.\" *MPR News*, 18 Mar. 2026, www.mprnews.org/story/2026/03/18/minnesotans-made-9-million-visits-to-food-shelves-in-2025.","url":"https://www.mprnews.org/story/2026/03/18/minnesotans-made-9-million-visits-to-food-shelves-in-2025","usedIn":"Game (83% of regular food shelf users visit more than once a month)" },
+
+  { "text":"U.S. Census Bureau. \"Estimated Percent of People of All Ages in Poverty\" by state, Small Area Income and Poverty Estimates (SAIPE), 2022–2024 (for example, \"Estimated Percent of People of All Ages in Poverty for Minnesota (PPAAMN27000A156NCEN)\"). *FRED*, Federal Reserve Bank of St. Louis, fred.stlouisfed.org/series/PPAAMN27000A156NCEN. Accessed 30 Nov. 2026.","url":"https://fred.stlouisfed.org/series/PPAAMN27000A156NCEN","usedIn":"Map (poverty view and the poverty vs. food insecurity chart, all 50 states and D.C., 2022–2024 average)" },
 ];
