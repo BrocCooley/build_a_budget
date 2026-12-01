@@ -907,7 +907,7 @@ const TEXT = {
   "mc.noRide": "no ride",
   "mc.rentCapped": "You owe a month of rent: no more paying late. Eviction notice risk.",
   "mc.rentFood": "Rent paid late to buy food",
-  "mc.fees": "Late fees",
+  "mc.fees": "Late fees (added to what you owe)",
   "card.title": "Your credit card",
   "card.titleBills": "Unpaid bills",
   "card.summary": "You borrowed **{charged}** on the card and paid **{cost}** in interest and late fees.",
@@ -1076,7 +1076,7 @@ const TEXT = {
   "intro.tag2": "Kid, age 4",
   "intro.tag3": "Cashier, 40 hrs/week",
   "intro.lead": "Pick your bills. Then live a year and see if the food lasts.",
-  "intro.mn": "**Minnesota is close to a best case.** Minneapolis's $16.37 minimum wage is more than double the federal $7.25. Minnesota has one of the largest state child tax credits ($1,750 per child), a renter's credit, and free health coverage at this income. See if it's enough.",
+  "intro.mn": "**Minnesota is close to a best case.** Minneapolis's $16.37 minimum wage is more than double the federal $7.25. Minnesota has one of the largest state child tax credits ($1,750 per child), a renter's credit, free health coverage for kids, and low-cost coverage for parents ($44 a month at this pay). See if it's enough.",
   "intro.pick": "Your city",
   "intro.stubPay": "{wage}/hr × {hours} hrs a month",
   "intro.stubTax": "Payroll taxes (Social Security, Medicare, MN Paid Leave: 8.09%)",
@@ -2556,7 +2556,7 @@ function monthCard(r) {
     ${r.shelfFood > 0.5 ? ln(t("mc.shelf", null, true), `<span class="accent">${fmt(r.shelfFood)}</span>`) : ""}
     ${r.rentCapped ? ln(`<span class="red">${t("mc.rentCapped", null, true)}</span>`, "") : ""}
     ${r.rentFood > 0.5 ? ln(`<span class="red">${t("mc.rentFood", null, true)}</span>`, `<span class="red">${fmt(r.rentFood)}</span>`) : ""}
-    ${r.behindAdded > 0.5 ? ln(`<span class="red">${t("mc.behind", null, true)}</span>`, `<span class="red">${fmt(r.behindAdded)}</span>`) : ""}
+    ${r.behindAdded - (r.rentLateFee || 0) > 0.5 ? ln(`<span class="red">${t("mc.behind", null, true)}</span>`, `<span class="red">${fmt(r.behindAdded - (r.rentLateFee || 0))}</span>`) : ""}
     ${r.chargedOff ? ln(`<span class="red">${t("mc.chargedOff", null, true)}</span>`, "") : ""}
     ${ln(t("mc.end", null, true), fmt(r.endCash), "tot")}
   </div>`;
