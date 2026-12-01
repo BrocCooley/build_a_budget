@@ -46,15 +46,20 @@
 
   <section class="section" id="povSection" aria-labelledby="povTitle" hidden>
     <p class="kicker">Compare · 2022–2024 average</p>
-    <h2 id="povTitle">Poverty and food insecurity, state by state</h2>
-    <p class="lede">Each dot is a state. Further right means a larger share of people below the poverty line. Higher up means a larger share of households that were food insecure. The line shows the overall trend. Hover over or tap a dot to see the state.</p>
+    <h2 id="povTitle">Poverty and food insecurity</h2>
+    <p class="lede">Food insecurity in the 10 states with the least poverty, compared with the 10 states with the most:</p>
     <div class="pstats" id="povStats"></div>
-    <div class="scatter-box" id="scatterBox">
-      <svg id="scatter" viewBox="0 0 640 420" role="group" aria-label="Scatter chart of U.S. states: poverty rate across, food insecurity rate up. Each dot can be focused with the Tab key."></svg>
-      <div class="tip" id="stip" aria-hidden="true"></div>
-    </div>
-    <p class="muted small-note">Poverty counts people; food insecurity counts households. A chart like this shows that the two rise together across states. On its own, it does not prove that one causes the other.</p>
-    <span class="cite">Food insecurity: (USDA ERS, 2025). Poverty: percent of people of all ages below the poverty line, (U.S. Census Bureau SAIPE, via FRED, 2025). Both are 3-year averages, 2022–2024. The full numbers are in the table above.</span>
+    <span class="cite">Food insecurity: (USDA ERS, 2025). Poverty: (U.S. Census Bureau SAIPE, via FRED, 2025). Both are 3-year averages, 2022–2024.</span>
+    <details class="table" id="povMore">
+      <summary>See every state on a chart</summary>
+      <p class="small-note" style="margin-top:0">Each dot is a state. Further right means more people below the poverty line. Higher up means more households short on food. The dashed line shows the overall trend. Hover over or tap a dot to see the state.</p>
+      <div class="scatter-box" id="scatterBox">
+        <svg id="scatter" viewBox="0 0 640 420" role="group" aria-label="Scatter chart of U.S. states: poverty rate across, food insecurity rate up. Each dot can be focused with the Tab key."></svg>
+        <div class="tip" id="stip" aria-hidden="true"></div>
+      </div>
+      <p class="muted small-note" id="povR"></p>
+      <p class="muted small-note" style="margin-bottom:14px">Poverty counts people; food insecurity counts households. A chart like this shows that the two rise together across states. On its own, it does not prove that one causes the other. The full numbers are in the table above.</p>
+    </details>
   </section>
 
   <section class="section">

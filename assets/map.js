@@ -223,9 +223,9 @@
     if (selected) markDot(selected);
 
     $("povStats").innerHTML = `
-      <div class="pstat"><b>${lo.toFixed(1)}%</b><span>of households food insecure, on average, in the <strong>10 states with the least poverty</strong></span></div>
-      <div class="pstat hi"><b>${hi.toFixed(1)}%</b><span>in the <strong>10 states with the most poverty</strong></span></div>
-      <div class="pstat"><b>r = ${r.toFixed(2)}</b><span>correlation across all 50 states and D.C. (1 would mean they always move together; 0 would mean no link)</span></div>`;
+      <div class="pstat"><span class="pk">Least poverty</span><b>${lo.toFixed(1)}%</b><span>of households food insecure</span></div>
+      <div class="pstat hi"><span class="pk">Most poverty</span><b>${hi.toFixed(1)}%</b><span>of households food insecure</span></div>`;
+    $("povR").textContent = `Correlation across all 50 states and D.C.: r = ${r.toFixed(2)} (1 would mean they always move together; 0 would mean no link).`;
     };
 
     const stip = $("stip"), sbox = $("scatterBox");
@@ -244,6 +244,7 @@
     sc.addEventListener("keydown", (e) => { const d = e.target.closest(".dot"); if (d && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(d.dataset.abbr); } });
     draw();
     let lastSmall = sc.classList.contains("small");
+    $("povMore").addEventListener("toggle", (e) => { if (e.target.open) { lastSmall = sc.parentNode.clientWidth < 520; draw(); } });
     addEventListener("resize", () => { const sm = sc.parentNode.clientWidth < 520; if (sm !== lastSmall) { lastSmall = sm; draw(); } });
     markDot = (abbr) => { sc.querySelectorAll(".dot.sel").forEach((d) => d.classList.remove("sel")); const d = sc.querySelector(`.dot[data-abbr="${abbr}"]`); if (d) d.classList.add("sel"); };
   }
