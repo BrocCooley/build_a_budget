@@ -26,18 +26,18 @@ window.CONTENT = {
   /* ---------- Home page ---------- */
   home_claim: "No income, no food.",
 
-  home_hook: "TODO: One or two short sentences to pull the reader in: a question, a quick scene, or a surprising fact.",
+  home_hook: "Can you budget well enough to avoid food insecurity on a cashier's budget? The game says you can't.",
 
   home_thesis: "Many people believe others go hungry because they budget badly or squander their money on unnecessary items, but income is the biggest issue that affects food insecurity.\n\nOn a typical low-income salary, it is not possible to buy enough healthy groceries, even when making the best budget choices, and government funding is necessary, or families skip meals.",
 
   /* ---------- Map page ---------- */
-  map_takeaway: "TODO: 2–3 short bullet points (start each line with - ). What should readers notice on the map, and why does it support your claim?",
+  map_takeaway: "- Food insecurity and poverty are closely tied. In the more food-insecure states, poverty is also higher.\n- When a family runs out of money, the family usually has to cut food in order to have a roof over their heads or keep their job.\n- This can be fixed by increased government funding or other government assistance programs to help those in need.",
 
   /* ---------- Game page ---------- */
   game_reflection: "TODO: 2–3 short bullet points (start each line with - ). What should the player realize after their year?",
 
   /* ---------- What Now page ---------- */
-  solutions: "TODO: 2–4 solutions, one per line, written as cards:\n- **Solution name:** One sentence on why it works better than budgeting advice.",
+  solutions: "Even with perfect budgeting choices and help from food shelves, most people have to skip meals without any government assistance. Government funding like SNAP (the Supplemental Nutrition Assistance Program, once called food stamps, which gives low-income families money for groceries on a card each month) already exists to help people with food insecurity. Even that is not enough in some situations, so government funding could be increased in order to help more people combat food insecurity.",
 
   /* ---------- Works Cited ----------
      Add your own MLA 9 entries here, one per line, in quotes, separated by commas.
