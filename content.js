@@ -34,10 +34,10 @@ window.CONTENT = {
   map_takeaway: "- Food insecurity and poverty are closely tied. In the more food-insecure states, poverty is also higher.\n- When a family runs out of money, the family usually has to cut food in order to have a roof over their heads or keep their job.\n- This can be fixed by increased government funding or other government assistance programs to help those in need.",
 
   /* ---------- Game page ---------- */
-  game_reflection: "TODO: 2–3 short bullet points (start each line with - ). What should the player realize after their year?",
+  game_reflection: "- Even with perfect budgeting choices and help from food shelves, families like the one in the game have to skip meals without any government assistance.",
 
   /* ---------- What Now page ---------- */
-  solutions: "Even with perfect budgeting choices and help from food shelves, most people have to skip meals without any government assistance. Government funding like SNAP (the Supplemental Nutrition Assistance Program, once called food stamps, which gives low-income families money for groceries on a card each month) already exists to help people with food insecurity. Even that is not enough in some situations, so government funding could be increased in order to help more people combat food insecurity.",
+  solutions: "Government funding like SNAP (the Supplemental Nutrition Assistance Program, once called food stamps, which gives low-income families money for groceries on a card each month) already exists to help people with food insecurity. Even that is not enough in some situations, so government funding must be increased in order to help more people combat food insecurity.\n\n- **SNAP and WIC:** In the game, they take a family from hundreds of skipped meals a year to zero.\n- **A monthly Child Tax Credit:** When the 2021 credit paid $300 a month per young child, food insufficiency among families with children fell about 26% (Shafer et al., 2022).\n- **Child care help:** Only 16% of eligible children got child care subsidies in 2019 (ASPE, 2022), and child care is one of the biggest bills in the game.",
 
   /* ---------- Works Cited ----------
      Add your own MLA 9 entries here, one per line, in quotes, separated by commas.
