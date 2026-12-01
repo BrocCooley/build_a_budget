@@ -165,22 +165,6 @@
   }).join("");
   $("callouts").addEventListener("click", (e) => { const b = e.target.closest("[data-pick]"); if (b) select(b.dataset.pick); });
 
-  // ---------- Table ----------
-  const rows = [...data.states].sort((a, b) => b.food_insecure_pct - a.food_insecure_pct);
-  const povTh = hasPov ? '<th class="n">In poverty</th>' : "";
-  const povTd = (s) => (hasPov ? `<td class="n">${s.poverty_pct.toFixed(1)}%</td>` : "");
-  $("tableWrap").innerHTML = `<div style="overflow-x:auto"><table>
-    <caption class="muted" style="text-align:left;padding:4px 0 8px">Sorted from highest to lowest food insecurity</caption>
-    <thead><tr><th>State</th><th class="n">Food insecure</th><th class="n">Very low food security</th>${povTh}<th>Food insecurity different from U.S.?</th></tr></thead>
-    <tbody>
-    <tr><td><strong>U.S. average</strong></td><td class="n"><strong>${US.food_insecure_pct.toFixed(1)}%</strong></td><td class="n"><strong>${US.very_low_pct.toFixed(1)}%</strong></td>${hasPov ? `<td class="n"><strong>${US_POV.toFixed(1)}%</strong></td>` : ""}<td>—</td></tr>
-    ${rows.map((s) => `<tr class="${HIGHLIGHT.includes(s.abbr) ? "hl" : ""}"><td>${esc(s.name)}</td>
-      <td class="n">${s.food_insecure_pct.toFixed(1)}% <span class="muted">±${s.food_insecure_moe.toFixed(1)}</span></td>
-      <td class="n">${s.very_low_pct.toFixed(1)}% <span class="muted">±${s.very_low_moe.toFixed(1)}</span></td>
-      ${povTd(s)}
-      <td>${s.food_insecure_sig_diff_from_us ? "Yes" : "No"}</td></tr>`).join("")}
-    </tbody></table></div>`;
-
   // ---------- Scatter: poverty (x) vs food insecurity (y) ----------
   let markDot = () => {};
   const sc = $("scatter");
