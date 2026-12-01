@@ -28,7 +28,7 @@ window.CONTENT = {
 
   home_hook: "TODO: One or two short sentences to pull the reader in: a question, a quick scene, or a surprising fact.",
 
-  home_thesis: "Many people believe others go hungry because they budget badly or squander their money on unnecessary items, but income is the biggest issue that affects food insecurity.\n\nOn a typical low-income salary, it is not possible to buy enough healthy groceries, even when making the best budget choices, and government funding is one of the best ways to solve this problem.",
+  home_thesis: "Many people believe others go hungry because they budget badly or squander their money on unnecessary items, but income is the biggest issue that affects food insecurity.\n\nOn a typical low-income salary, it is not possible to buy enough healthy groceries, even when making the best budget choices, and government funding is necessary, or families skip meals.",
 
   /* ---------- Map page ---------- */
   map_takeaway: "TODO: 2–3 short bullet points (start each line with - ). What should readers notice on the map, and why does it support your claim?",
