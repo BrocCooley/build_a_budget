@@ -6,10 +6,7 @@ window.WORKS_CITED = [
   { text: "*Child Care in America: 2024 Affordability Analysis*. Child Care Aware of America, 2025, info.childcareaware.org/hubfs/Affordability_Analysis_Updated_2024.pdf.",
     url: "https://info.childcareaware.org/hubfs/Affordability_Analysis_Updated_2024.pdf", usedIn: "Game (child care prices, 4-year-old, center and family child care, Minnesota)" },
 
-  { text: "Smith, Jordan-Marie. \"USDA Cancels Survey Tracking How Many Americans Struggle to Get Enough Food.\" *NPR*, 22 Sept. 2025, www.npr.org/2025/09/22/nx-s1-5549115/usda-food-insecurity-survey-hunger.",
-    url: "https://www.npr.org/2025/09/22/nx-s1-5549115/usda-food-insecurity-survey-hunger", usedIn: "Game (2024 was the last year USDA published the report)" },
-
-  { text: "United States, Congress. *An Act to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14* [One Big Beautiful Bill Act]. Public Law 119-21, 4 July 2025. *GovInfo*, U.S. Government Publishing Office, www.govinfo.gov/app/details/PLAW-119publ21.",
+{ text: "United States, Congress. *An Act to Provide for Reconciliation Pursuant to Title II of H. Con. Res. 14* [One Big Beautiful Bill Act]. Public Law 119-21, 4 July 2025. *GovInfo*, U.S. Government Publishing Office, www.govinfo.gov/app/details/PLAW-119publ21.",
     url: "https://www.govinfo.gov/app/details/PLAW-119publ21", usedIn: "Game (2025 standard deduction and Child Tax Credit)" },
 
   { text: "\"Economic Hardships.\" *Economic Well-Being of U.S. Households in 2025*, Board of Governors of the Federal Reserve System, May 2026, www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-economic-hardships.htm.",
@@ -34,10 +31,7 @@ window.WORKS_CITED = [
 
 
 
-  { text: "\"Federal Reserve Board Issues Economic Well-Being of U.S. Households in 2024 Report.\" Board of Governors of the Federal Reserve System, 28 May 2025, www.federalreserve.gov/newsevents/pressreleases/other20250528a.htm.",
-    url: "https://www.federalreserve.gov/newsevents/pressreleases/other20250528a.htm", usedIn: "Game ($400 emergency statistic)" },
-
-  { text: "\"Food Security in the U.S.: Key Statistics & Graphics.\" Economic Research Service, U.S. Department of Agriculture, updated 30 Mar. 2026, www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics.",
+{ text: "\"Food Security in the U.S.: Key Statistics & Graphics.\" Economic Research Service, U.S. Department of Agriculture, updated 30 Mar. 2026, www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics.",
     url: "https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/key-statistics-graphics", usedIn: "Home and Map (state data file and 2001–2024 trend data)" },
 
 
@@ -136,9 +130,7 @@ window.WORKS_CITED = [
 
   { "text":"Minnesota Statutes, section 290.0693, \"Renter's Credit.\" *Office of the Revisor of Statutes*, www.revisor.mn.gov/statutes/cite/290.0693.","url":"https://www.revisor.mn.gov/statutes/cite/290.0693","usedIn":"Game (renter's credit formula: 17% of rent)" },
 
-  { "text":"\"Holiday Shoppers Plan to Spend Briskly.\" *Gallup*, Oct. 2025, news.gallup.com/poll/697061/holiday-shoppers-plan-spend-briskly.aspx.","url":"https://news.gallup.com/poll/697061/holiday-shoppers-plan-spend-briskly.aspx","usedIn":"Game (holiday gifts: $651 planned by households under $50,000)" },
-
-  { "text":"\"Ho, Ho, Hope Has Arrived: 2025 Toy Shop Serving 16,000 Kids in Twin Cities.\" *The Salvation Army USA*, 2025, www.salvationarmyusa.org/usa-central-territory/northern/stories/ho-ho-hope-has-arrived-2025-toy-shop-serving-16000-kids-in-twin-cities/.","url":"https://www.salvationarmyusa.org/usa-central-territory/northern/stories/ho-ho-hope-has-arrived-2025-toy-shop-serving-16000-kids-in-twin-cities/","usedIn":"Game (free toy drive option)" },
+{ "text":"\"Ho, Ho, Hope Has Arrived: 2025 Toy Shop Serving 16,000 Kids in Twin Cities.\" *The Salvation Army USA*, 2025, www.salvationarmyusa.org/usa-central-territory/northern/stories/ho-ho-hope-has-arrived-2025-toy-shop-serving-16000-kids-in-twin-cities/.","url":"https://www.salvationarmyusa.org/usa-central-territory/northern/stories/ho-ho-hope-has-arrived-2025-toy-shop-serving-16000-kids-in-twin-cities/","usedIn":"Game (free toy drive option)" },
 
   { "text":"Board of Governors of the Federal Reserve System. \"Uniform Retail Credit Classification and Account Management Policy.\" *Federal Reserve Regulatory Service*, www.federalreserve.gov/frrs/guidance/uniform-retail-credit-classification-and-account-management-policy.htm.","url":"https://www.federalreserve.gov/frrs/guidance/uniform-retail-credit-classification-and-account-management-policy.htm","usedIn":"Game (cards are charged off at 180 days past due)" },
 
