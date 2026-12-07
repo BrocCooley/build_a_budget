@@ -159,17 +159,39 @@ tr.hl td{background:#fff3c4}
 .small-note{font-size:14px;max-width:68ch;margin:10px 0 0}
 @media (max-width:640px){.pstat b{font-size:32px}}
 
-/* ---------- Photos ---------- */
-.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;margin-bottom:8px}
-.photo{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--line)}
-.photo figcaption{padding:12px 16px 14px;font-size:15px;line-height:1.45}
-.photo .cite{display:inline;margin:0 0 0 2px}
-.photo .credit{display:block;font-size:12px;color:var(--muted);margin-top:8px}
-.photo .credit a{color:inherit}
-.photo.side{display:grid;grid-template-columns:minmax(0,260px) 1fr;align-items:center;max-width:760px;margin:28px 0 8px}
-.photo.side img{aspect-ratio:4/5;height:100%}
-@media (max-width:700px){.photos{grid-template-columns:1fr}.photo.side{grid-template-columns:1fr}.photo.side img{aspect-ratio:4/3}}
+/* ---------- Photos (foreground) ---------- */
+.credit{display:block;font-size:12px;opacity:.85;margin-top:4px}
+.credit a{color:inherit}
+.photo-note{font-size:13.5px;line-height:1.45;margin:18px 0 0;max-width:62ch;opacity:.92}
+/* Home: full-width photo behind the claim */
+.hero-photo{position:relative;overflow:hidden;background:#141a17;color:#fff;display:flex;align-items:flex-end;min-height:min(84vh,680px)}
+.hero-photo .bg,.banner .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 55%)}
+.hero-photo::after,.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,16,14,.15) 0%,rgba(12,16,14,.45) 40%,rgba(12,16,14,.9) 100%);pointer-events:none}
+.hero-in{position:relative;z-index:1;padding-top:120px;padding-bottom:34px;width:100%}
+.hero-photo .kicker{color:rgba(255,255,255,.8)}
+.hero-photo .claim .content-text p{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero-photo .hook .content-text p{color:#fff;font-size:clamp(19px,2.2vw,23px);text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.hero-photo .yw{color:var(--yellow-ink)}
+/* Home: the family photo beside the thesis */
+.argument-split{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:28px;align-items:center;margin-top:36px}
+.split-photo{margin:0}
+.split-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:20px;box-shadow:0 18px 40px -26px rgba(0,0,0,.5)}
+.split-photo figcaption{font-size:14px;color:var(--muted);margin-top:10px;line-height:1.45}
+.argument-split .thesis-box{margin:0}
+/* Page headers with a photo behind the title */
+.banner{position:relative;overflow:hidden;border-radius:22px;background:#141a17;color:#fff;display:flex;align-items:flex-end;min-height:420px;margin:28px 0 10px}
+.banner.small{min-height:300px;margin-top:8px}
+.banner-in{position:relative;z-index:1;padding:28px 28px 22px;max-width:760px}
+.banner .kicker{color:rgba(255,255,255,.8)}
+.banner h1,.banner h2{color:#fff;margin-bottom:10px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.banner h2{margin-top:0}
+.banner .lede{color:#fff;margin:0}
+@media (max-width:700px){
+  .argument-split{grid-template-columns:1fr;gap:18px}
+  .split-photo img{aspect-ratio:4/3;object-position:50% 35%}
+  .banner{min-height:360px;border-radius:18px}.banner-in{padding:22px 18px 18px}
+  .hero-photo{min-height:min(88vh,620px)}.hero-in{padding-top:90px}
+}
 
 /* ---------- Game ---------- */
 .game-frame{display:block;width:100%;max-width:480px;height:860px;border:1px solid var(--line);border-radius:18px;background:#f3efe6;box-shadow:0 18px 40px -26px rgba(0,0,0,.45)}

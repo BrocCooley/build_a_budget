@@ -238,6 +238,8 @@ a.btn{text-decoration:none;box-sizing:border-box}
 .gphoto{position:relative;margin:0 0 14px;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
 .gphoto img{display:block;width:100%;height:150px;object-fit:cover}
 .gphoto.wide img{height:auto;aspect-ratio:4/3}
+.gphoto.intro{margin:14px 0 12px}
+.gphoto.intro img{height:auto;aspect-ratio:16/10;object-position:50% 38%}
 .gphoto figcaption{padding:10px 14px 0;font-size:15px;line-height:1.4}
 .gcredit{display:block;padding:6px 14px 9px;font-size:11px;color:var(--muted)}
 .gcredit a{color:inherit}
@@ -2000,6 +2002,7 @@ const screens = {
     return `<div class="hero">
       <p class="kicker">${t("intro.kicker")}</p>
       <h1><span>${t("intro.title1")}</span><span>${t("intro.title2")}</span><span>${t("intro.title3")}</span></h1>
+      <figure class="gphoto intro"><img src="../../assets/img/parent-and-child.jpg" alt="A mother holds her toddler on her hip while she cooks at a kitchen counter."><span class="gcredit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:2024_U.S._Department_of_Agriculture_(USDA)_Food_and_Nutrition_Service%E2%80%99s_(FNS)_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_family_in_everyday_environments_-_27.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></figure>
       <div class="who"><span>${icon("parent")}${t("intro.tag1")}</span><span>${icon("kid")}${t("intro.tag2")}</span><span>${icon("cart")}${t("intro.tag3")}</span></div>
       <p class="lead">${t("intro.lead")}</p>
       <div class="bestcase">${t("intro.mn")}<span class="cite">(City of Minneapolis, 2026; U.S. Dept. of Labor; NCSL, 2026; MN DHS, 2026)</span></div>
@@ -2112,7 +2115,7 @@ const screens = {
         else {
           const car = S.c.transport === "car", b = sim.base;
           const sw = !!y.switching;
-          body = `${sw ? "" : `<figure class="gphoto"><img src="../../assets/img/empty-fridge.jpg" alt="An almost empty refrigerator with one lemon on a bare shelf." style="object-position:50% 52%"><span class="gcredit">Photo: matthew098, <a href="https://commons.wikimedia.org/wiki/File:Empty_fridge.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figure>`}<h3 class="red" style="margin:0 0 6px">${t(sw ? "cut.switchTitle" : "cut.title")}</h3>
+          body = `<h3 class="red" style="margin:0 0 6px">${t(sw ? "cut.switchTitle" : "cut.title")}</h3>
             ${S.y.choices.cutOnce ? `<div class="note bad">${t("cut.skipped." + S.y.choices.cutOnce.type, { pay: fmt(b.net), cost: fmt(S.y.choices.cutOnce.type === "care" ? b.care : b.transport) })}</div>` : ""}
             <p class="lead">${sw ? t("cut.switchLead", { now: t("plan." + (foodPlanAt(y.shown + 1) || "skip"), null, true), month: MONTHS[Math.min(11, y.shown + 1)] }) : t(S.y.noSnap ? "year.cutLeadNoSnap" : "year.cutLead", { month: MONTHS[r.m], gap: `<span class="red">${fmt(r.foodGap)}</span>` })}</p>
             <div class="opts">
