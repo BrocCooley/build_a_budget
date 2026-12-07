@@ -159,6 +159,18 @@ tr.hl td{background:#fff3c4}
 .small-note{font-size:14px;max-width:68ch;margin:10px 0 0}
 @media (max-width:640px){.pstat b{font-size:32px}}
 
+/* ---------- Photos ---------- */
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;margin-bottom:8px}
+.photo{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--line)}
+.photo figcaption{padding:12px 16px 14px;font-size:15px;line-height:1.45}
+.photo .cite{display:inline;margin:0 0 0 2px}
+.photo .credit{display:block;font-size:12px;color:var(--muted);margin-top:8px}
+.photo .credit a{color:inherit}
+.photo.side{display:grid;grid-template-columns:minmax(0,260px) 1fr;align-items:center;max-width:760px;margin:28px 0 8px}
+.photo.side img{aspect-ratio:4/5;height:100%}
+@media (max-width:700px){.photos{grid-template-columns:1fr}.photo.side{grid-template-columns:1fr}.photo.side img{aspect-ratio:4/3}}
+
 /* ---------- Game ---------- */
 .game-frame{display:block;width:100%;max-width:480px;height:860px;border:1px solid var(--line);border-radius:18px;background:#f3efe6;box-shadow:0 18px 40px -26px rgba(0,0,0,.45)}
 .game-layout{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start}
