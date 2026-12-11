@@ -3,16 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f3efe6">
+<meta name="theme-color" content="#11151c">
 <title>Build a Budget</title>
 <meta name="description" content="A budgeting game about food insecurity: one cashier's paycheck in Minneapolis, one year, and what's left for food.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap">
 <style>
 :root{
-  --bg:#f3efe6; --card:#fffdf8; --paper:#fffef9; --ink:#17201c; --muted:#5f665f; --faint:#8b918a; --line:#e3ddd0;
-  --accent:#1d6b52; --accent-ink:#ffffff; --accent-soft:#dcebe3; --accent-deep:#124a38;
-  --red:#c0331f; --red-soft:#f6ddd7; --amber:#b7791f;
-  --s1:#17201c; --s2:#3d4641; --s3:#646c67; --s4:#8d938e; --s5:#b6bab4;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Charter,Georgia,serif;
+  /* Dark = the problem. The "hope" values below turn the lights on where food aid changes the outcome. */
+  --bg:#11151c; --card:#1b212b; --paper:#232b37; --ink:#e4e8ee; --muted:#a5aebb; --faint:#8d97a5; --line:#343d4a;
+  --accent:#e9bd55; --accent-ink:#17120a; --accent-soft:#322c1c; --accent-deep:#f0cd78;
+  --red:#ff8371; --red-soft:#3a2126; --amber:#c9843a; --on-fill:#17120a; --veil:rgba(17,21,28,.93);
+  --s1:#dfe5ec; --s2:#b4bdc9; --s3:#8a95a3; --s4:#667180; --s5:#465160;
+  --hand:"Nanum Pen Script","Segoe Print","Bradley Hand",cursive;
+  --serif:Newsreader,"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Charter,Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
   --ease:cubic-bezier(.2,.8,.2,1);
@@ -25,7 +30,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .app{max-width:480px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;position:relative}
 
 /* ---------- Meter ---------- */
-.meter{position:sticky;top:0;z-index:10;background:rgba(243,239,230,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 16px 10px;border-bottom:1px solid var(--line);transition:transform .4s var(--ease)}
+.meter{position:sticky;top:0;z-index:10;background:var(--veil);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 16px 10px;border-bottom:1px solid var(--line);transition:transform .4s var(--ease)}
 .meter.idle{transform:translateY(-100%);position:absolute;left:0;right:0;pointer-events:none}
 .meter-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .meter-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;font-weight:700}
@@ -202,7 +207,7 @@ a.btn{text-decoration:none;box-sizing:border-box}
 .who svg.i{width:17px;height:17px}
 
 /* ---------- Phone notification ---------- */
-.notif{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:20px;padding:13px 14px;box-shadow:0 14px 34px -16px rgba(0,0,0,.35);margin:4px 0 20px;animation:drop .65s cubic-bezier(.2,1.3,.35,1) both}
+.notif{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:13px 14px;box-shadow:0 14px 34px -16px rgba(0,0,0,.35);margin:4px 0 20px;animation:drop .65s cubic-bezier(.2,1.3,.35,1) both}
 @keyframes drop{from{opacity:0;transform:translateY(-40px) scale(.96)}}
 .notif-icon{flex:none;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;color:#fff;background:var(--ink)}
 .notif-icon.red{background:var(--red)}
@@ -239,7 +244,13 @@ a.btn{text-decoration:none;box-sizing:border-box}
 .gphoto img{display:block;width:100%;height:150px;object-fit:cover}
 .gphoto.wide img{height:auto;aspect-ratio:4/3}
 .gphoto.intro{margin:14px 0 12px}
-.gphoto.intro img{height:auto;aspect-ratio:16/10;object-position:50% 38%}
+.gphoto.intro img{height:auto;aspect-ratio:4/5;object-position:48% 50%}
+.intro-split{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:14px;align-items:center}
+.intro-split h1{font-size:clamp(22px,7.6vw,40px)}
+.intro-split h1 span{white-space:nowrap}
+.gphoto.intro{background:none;border:0;border-radius:0;overflow:visible}
+.gphoto.intro img{border-radius:12px}
+.gphoto.intro .gcredit{padding:5px 0 0;font-size:10px;line-height:1.35}
 .gphoto figcaption{padding:10px 14px 0;font-size:15px;line-height:1.4}
 .gcredit{display:block;padding:6px 14px 9px;font-size:11px;color:var(--muted)}
 .gcredit a{color:inherit}
@@ -348,16 +359,24 @@ ul.bl li.hl{background:var(--accent-soft);border-color:var(--accent)}
 .story{font-family:var(--serif);font-size:19px;line-height:1.25;font-weight:700;margin:2px 0 10px}
 .season{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 -4px 10px;padding:10px 12px;border-radius:14px}
 .season h2{margin:0}
-.season.s0{background:linear-gradient(120deg,#dbe7f3,#eef3f8)}
-.season.s1{background:linear-gradient(120deg,#dcefd9,#f0f6ea)}
-.season.s2{background:linear-gradient(120deg,#fbe9c4,#fdf4e1)}
-.season.s3{background:linear-gradient(120deg,#f6d9c2,#fbeee2)}
-.schip{display:inline-flex;align-items:center;gap:5px;font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.75);color:#33403a}
+.season.s0{background:linear-gradient(120deg,#22324a,#1b2330)}
+.season.s1{background:linear-gradient(120deg,#23382c,#1b2622)}
+.season.s2{background:linear-gradient(120deg,#40351d,#27241c)}
+.season.s3{background:linear-gradient(120deg,#43291f,#28201e)}
+.schip{display:inline-flex;align-items:center;gap:5px;font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(0,0,0,.35);color:var(--ink)}
 .schip svg{width:14px;height:14px}
 .story{border-left:4px solid var(--accent);padding-left:10px}
 .rv-k{font:700 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 !important}
 .bestcase{margin:14px 0 4px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;font-size:15px;line-height:1.45}
-.bestcase .cite{display:block;margin-top:4px}
+.bestcase .cite{display:block;margin-top:8px}
+details.rec + .kicker{margin-top:24px}
+@media (max-width:430px){#screen table.cmp th{white-space:normal;vertical-align:bottom}#screen table.cmp th,#screen table.cmp td{padding-left:4px;padding-right:4px}}
+details.bestcase{margin:14px 0 4px;padding:0 14px}
+details.bestcase[open]{padding-bottom:12px}
+details.bestcase summary{padding:12px 0}
+.bestcase ul{margin:0;padding-left:20px}
+.bestcase li{margin:0 0 6px}
+.stub span:last-child{white-space:nowrap}
 .opt.armed{border-color:var(--red);background:var(--red-soft)}
 .blr{font-size:14.5px;margin:2px 0 10px}
 .blr div{display:flex;justify-content:space-between;gap:12px;padding:3px 0}
@@ -519,10 +538,12 @@ body.editmode .tk.tk-locked:hover{background:rgba(0,0,0,.05);box-shadow:0 0 0 2p
 #edbar .cnt{display:inline-block;min-width:20px;padding:2px 6px;border-radius:999px;background:#fff;color:#17201c;font-size:12px;margin-left:4px}
 #ebChip{position:fixed;z-index:90;background:#17201c;color:#fff;border:0;border-radius:999px;padding:10px 15px;font:700 13px/1 var(--sans);box-shadow:0 8px 20px -8px rgba(0,0,0,.5);cursor:pointer;white-space:nowrap}
 #ebPop{position:fixed;z-index:95;width:min(92vw,380px);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.45);padding:12px;font:15px/1.45 var(--sans)}
+#ebPop,.sh-card,.ep-btns button{background:var(--card)!important}
+.ep-btns button.pri{background:var(--accent)!important;color:var(--on-fill)!important}
 .ep-head{display:flex;justify-content:space-between;align-items:center;font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .ep-x{border:0;background:none;font-size:16px;cursor:pointer;color:var(--muted)}
 .ep-box{min-height:44px;border:1.5px solid var(--accent);border-radius:10px;padding:10px 12px;outline:none;background:var(--card);white-space:pre-wrap}
-.ph{display:inline-block;padding:0 7px;margin:0 1px;border-radius:6px;background:#e7e3d9;color:var(--muted);font:600 12px/1.7 var(--mono);user-select:none;-webkit-user-select:none;vertical-align:1px}
+.ph{display:inline-block;padding:0 7px;margin:0 1px;border-radius:6px;background:var(--line);color:var(--muted);font:600 12px/1.7 var(--mono);user-select:none;-webkit-user-select:none;vertical-align:1px}
 .ep-hint{font-size:12.5px;color:var(--muted);margin:8px 0}
 .ep-hint.err{color:var(--red);font-weight:600}
 .ep-btns{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
@@ -541,6 +562,35 @@ body.editmode .tk.tk-locked:hover{background:rgba(0,0,0,.05);box-shadow:0 0 0 2p
 .sh-h{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
 .sh-empty{color:var(--muted);font-size:14px;margin:0 0 8px}
 #ebToast{position:fixed;left:50%;bottom:140px;transform:translateX(-50%);z-index:110;background:#17201c;color:#fff;padding:11px 16px;border-radius:14px;font:600 14px/1.35 var(--sans);box-shadow:0 10px 24px -10px rgba(0,0,0,.5);width:max-content;max-width:90vw;text-align:center}
+
+/* ---------- Handwritten budget theme ---------- */
+html{color-scheme:dark}
+html:has(body[data-mood="hope"]){color-scheme:light}
+body{transition:background .8s}
+.kicker,.section,.rv-k,ul.bl li b.h{font:400 25px/1.1 var(--hand);letter-spacing:0;text-transform:none;color:var(--accent)}
+.btn{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--s2)}
+.btn.go{background:var(--accent);color:var(--on-fill)}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--muted)}
+.btn.link{background:none;color:var(--muted)}
+.notif-icon,.ym .ev{color:var(--bg)}
+.wi-b.on{color:var(--bg)}
+.notif-icon.red,.notif-icon.green,.tag.no,.cardpill,.foodpill,.mresult,.ym.ok,.ym.bad,.ym.dip,.cal div.on,.ylegend i,.wi-strip i,
+.ym.ok::after,.ym.dip::after,.ym.bad::after{color:var(--on-fill)}
+.ym .rf{color:#17120a}
+.nl-dot{border-color:var(--bg)}
+.gphoto img{filter:grayscale(.7) brightness(.85)}
+/* Real paper stays paper, even in the dark */
+.receipt,.stub{--paper:#cbd1d9;--ink:#151a22;--muted:#3f4957;--red:#a3211a;--accent:#1c3f7a;color:var(--ink)}
+/* "With SNAP and WIC" is the one lit box on a dark screen */
+.vcol.wi{background:#fff;--ink:#151d28;--muted:#4a5563;--accent:#0b568f;color:#151d28;box-shadow:0 0 34px -4px rgba(255,214,102,.6)}
+body[data-mood="hope"]{
+  --bg:#f1f8ff; --card:#ffffff; --paper:#f4f9ff; --ink:#151d28; --muted:#4a5563; --faint:#66717f; --line:#cfdcea;
+  --accent:#0b568f; --accent-ink:#ffffff; --accent-soft:#fff0b8; --accent-deep:#083f6a;
+  --red:#b3261e; --red-soft:#fbe3df; --amber:#9a5a12; --on-fill:#ffffff; --veil:rgba(241,248,255,.93);
+  --s1:#151d28; --s2:#3a4654; --s3:#5f6c7b; --s4:#8b97a5; --s5:#b5c0cc;
+  background:var(--bg);color:var(--ink)}
+body[data-mood="hope"] .gphoto img{filter:none}
 
 @media (max-width:360px){ h1{font-size:38px} h2{font-size:26px} .big{font-size:54px} }
 @media (prefers-reduced-motion:reduce){ *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition:none!important} }
@@ -1084,7 +1134,10 @@ const TEXT = {
   "intro.tag2": "Kid, age 4",
   "intro.tag3": "Cashier, 40 hrs/week",
   "intro.lead": "Pick your bills. Then live a year and see if the food lasts.",
-  "intro.mn": "**Minnesota is close to a best case.** Minneapolis's $16.37 minimum wage is more than double the federal $7.25. Minnesota has one of the largest state child tax credits ($1,750 per child), a renter's credit, free health coverage for kids, and low-cost coverage for parents ($44 a month at this pay). See if it's enough.",
+  "intro.mn": "Minnesota is close to a best case. See if it's enough.",
+  "intro.mnWage": "Minneapolis's **$16.37** minimum wage is more than double the federal $7.25.",
+  "intro.mnCredit": "Minnesota has one of the largest state child tax credits (**$1,750** per child) and a renter's credit.",
+  "intro.mnHealth": "Health coverage is free for kids and low-cost for parents (**$44** a month at this pay).",
   "intro.pick": "Your city",
   "intro.stubPay": "{wage}/hr × {hours} hrs a month",
   "intro.stubTax": "Payroll taxes (Social Security, Medicare, MN Paid Leave: 8.09%)",
@@ -1247,7 +1300,6 @@ const TEXT = {
   "final.grid": "About **{n} in every 100** households.",
   "final.closing": "This wasn't a worst case. It was a typical cashier's paycheck, typical rent, and emergencies at real-world odds.",
   "final.sources": "Sources",
-  "final.photo": "Cars line up outside a food pantry. Minnesotans made a record **9 million** food shelf visits in 2025 (MPR News, 2026).",
   "final.site": "Back to the full project",
   "final.help": "Where to find food help now",
   "final.again": "Play again",
@@ -2001,11 +2053,13 @@ const screens = {
     };
     return `<div class="hero">
       <p class="kicker">${t("intro.kicker")}</p>
-      <h1><span>${t("intro.title1")}</span><span>${t("intro.title2")}</span><span>${t("intro.title3")}</span></h1>
-      <figure class="gphoto intro"><img src="../../assets/img/parent-and-child.jpg" alt="A mother holds her toddler on her hip while she cooks at a kitchen counter."><span class="gcredit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:2024_U.S._Department_of_Agriculture_(USDA)_Food_and_Nutrition_Service%E2%80%99s_(FNS)_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_family_in_everyday_environments_-_27.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></figure>
+      <div class="intro-split"><h1><span>${t("intro.title1")}</span><span>${t("intro.title2")}</span><span>${t("intro.title3")}</span></h1>
+        <figure class="gphoto intro"><img src="../../assets/img/counting-dollars.jpg" alt="Hands count a small stack of one-dollar bills in a dark room."><span class="gcredit">Photo: Alexander Grey, <a href="https://unsplash.com/photos/focus-photography-of-person-counting-dollar-banknotes--8a5eJ1-mmQ" target="_blank" rel="noopener">Unsplash</a>, <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a></span></figure></div>
       <div class="who"><span>${icon("parent")}${t("intro.tag1")}</span><span>${icon("kid")}${t("intro.tag2")}</span><span>${icon("cart")}${t("intro.tag3")}</span></div>
       <p class="lead">${t("intro.lead")}</p>
-      <div class="bestcase">${t("intro.mn")}<span class="cite">(City of Minneapolis, 2026; U.S. Dept. of Labor; NCSL, 2026; MN DHS, 2026)</span></div>
+      <details class="rec bestcase"><summary>${t("intro.mn")}</summary>
+        <ul><li>${t("intro.mnWage")}</li><li>${t("intro.mnCredit")}</li><li>${t("intro.mnHealth")}</li></ul>
+        <span class="cite">(City of Minneapolis, 2026; U.S. Dept. of Labor; NCSL, 2026; MN DHS, 2026)</span></details>
       <div class="opts"><p class="kicker" style="margin-top:20px">${t("intro.pick")}</p>${cityBtn("minneapolis")}</div>
     </div>`;
   },
@@ -2354,7 +2408,7 @@ const screens = {
     setTimeout(() => {
       document.querySelectorAll(".picto.fill svg").forEach((el, i) => { if (i < Math.round(st.foodInsecure2024)) setTimeout(() => el.classList.add("red"), i * 70); });
     }, 300);
-    return `${bl}<figure class="gphoto wide" style="margin-top:28px"><img src="../../assets/img/food-pantry-line.jpg" alt="A long line of cars waiting to turn in at a sign that reads Food Pantry Entrance." loading="lazy"><figcaption>${t("final.photo")}</figcaption><span class="gcredit">Photo: Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Food_pantry_car_line.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a></span></figure><p class="kicker">${t("final.kicker")}</p>
+    return `${bl}<p class="kicker">${t("final.kicker")}</p>
       <div class="stat">
         <div class="big" data-count="${st.foodInsecure2024}" data-dec="1" style="font-size:56px">0%</div>
         <p>${t("final.stat")}</p>
@@ -2612,6 +2666,7 @@ function countUp() {
 function go(name) {
   yStop();
   S.screen = name;
+  document.body.dataset.mood = name === "final" || (name === "snap" && path().snap > 0) ? "hope" : "dark";   // the lights come on where food aid changes the outcome
   if (name === "basics") S.c.basics = true;
   if (name === "snap") S.c.snap = true;
   const m = $("screen");

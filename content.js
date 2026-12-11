@@ -28,16 +28,16 @@ window.CONTENT = {
 
   home_hook: "Can you budget well enough to avoid food insecurity on a cashier's budget? The game says you can't.",
 
-  home_thesis: "Many people believe others go hungry because they budget badly or squander their money on unnecessary items, but income is the biggest issue that affects food insecurity.\n\nOn a typical low-income salary, it is not possible to buy enough healthy groceries, even when making the best budget choices, and government funding is necessary, or families skip meals.",
+  home_thesis: "Many people believe others go hungry because they budget badly or squander their money on unnecessary items, but income is the biggest issue that affects food insecurity.\n\nOn a typical low-income salary, it is not possible to buy enough healthy groceries, even when making the best budget choices. Government funding is necessary, or families will skip meals.",
 
   /* ---------- Map page ---------- */
-  map_takeaway: "- Food insecurity and poverty are closely tied. In the more food-insecure states, poverty is also higher.\n- When a family runs out of money, the family usually has to cut food in order to have a roof over their heads or keep their job.\n- This can be fixed by increased government funding or other government assistance programs to help those in need.",
+  map_takeaway: "- Food insecurity and poverty are closely tied. In the more food-insecure states, poverty is also higher.\n- When families run out of money, they usually have to cut food to keep a roof over their heads or keep their jobs.\n- More government funding or other assistance programs can help fix this problem.",
 
   /* ---------- Game page ---------- */
   game_reflection: "- Even with perfect budgeting choices and help from food shelves, families like the one in the game have to skip meals without any government assistance.",
 
   /* ---------- What Now page ---------- */
-  solutions: "Government funding like SNAP already exists to help people with food insecurity. SNAP, the Supplemental Nutrition Assistance Program, is a federal program that gives low-income households monthly benefits to buy food. Even that is not enough in some situations, so government funding must be increased in order to help more people combat food insecurity.\n\n- **SNAP and WIC:** In the game, they take a family from hundreds of skipped meals a year to zero.\n- **A monthly Child Tax Credit:** In 2021, the government gave families a $300 credit per young child. The money came every month from July to December, with the rest at tax time, for up to $3,600 a year (IRS). Food insufficiency dropped about 26% after the payments began (Shafer et al., 2022).\n- **Child care help:** Only 16% of eligible children got child care subsidies in 2019 (Chien, 2022). Child care is one of the biggest line items in the game.",
+  solutions: "Government funding like SNAP already exists to help people with food insecurity. SNAP, the Supplemental Nutrition Assistance Program, is a federal program that gives low-income households monthly benefits to buy food. Even that is not enough in some situations, so government funding must be increased in order to help more people combat food insecurity.\n\n- **SNAP and WIC:** In the game, they take a family from hundreds of skipped meals a year to zero.\n- **A monthly Child Tax Credit:** In 2021, the government gave families a credit of $300 a month per young child. The money came every month from July to December, with the rest at tax time, for up to $3,600 a year (IRS). Food insufficiency dropped about 26% after the payments began (Shafer et al., 2022).\n- **Child care help:** Only 16% of eligible children got child care subsidies in 2019 (Chien, 2022). Child care is one of the biggest line items in the game.",
 
   /* ---------- Works Cited ----------
      Add your own MLA 9 entries here, one per line, in quotes, separated by commas.

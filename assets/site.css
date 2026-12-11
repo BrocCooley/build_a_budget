@@ -1,16 +1,20 @@
-/* Shared site styles — colors and type match the Build a Budget game. */
+/* Shared site styles. Theme: a handwritten budget.
+   The problem pages are dark, like doing the bills at night. The What Now page (the hope) is in daylight.
+   Handwriting is for short notes and numbers only; the writing itself is set in Newsreader. */
 :root{
-  --bg:#f3efe6; --card:#fffdf8; --ink:#17201c; --muted:#525a54; --line:#e0dacb;
-  --accent:#1d6b52; --accent-deep:#124a38; --accent-soft:#dcebe3;
+  --bg:#11151c; --card:#1b212b; --ink:#e4e8ee; --muted:#a5aebb; --line:#343d4a;
+  --accent:#e9bd55; --accent-deep:#f0cd78; --accent-soft:#322c1c; --on-accent:#17120a;
+  --red:#ff8371; --sheet:#cbd1d9; --sheet-line:#aab6c6; --pen:#1c3f7a; --redpen:#a3211a; --sheet-ink:#151a22;
+  --hand:"Nanum Pen Script","Segoe Print","Bradley Hand",cursive;
   --yellow:#fff8d6; --yellow-line:#c9a227; --yellow-ink:#5c4a00;
-  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Charter,Georgia,serif;
+  --serif:Newsreader,"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Charter,Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
   --wrap:1040px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
 a{color:var(--accent-deep);text-underline-offset:3px}
 a:hover{color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
@@ -104,12 +108,12 @@ p{margin:0 0 16px}
 .map-layout{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start}
 .map-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;position:relative}
 #usmap{display:block;width:100%;height:auto}
-#usmap path{stroke:#fff;stroke-width:.8;cursor:pointer;transition:opacity .15s}
+#usmap path{stroke:var(--card);stroke-width:.8;cursor:pointer;transition:opacity .15s}
 #usmap path:hover,#usmap path:focus{stroke:var(--ink);stroke-width:2;outline:none}
 #usmap path.sel{stroke:var(--ink);stroke-width:2.6}
 #usmap path.hl{stroke:#c9a227;stroke-width:2.4}
 #usmap g.top path{pointer-events:auto}
-#usmap text{font:700 13px var(--mono);fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+#usmap text{font:700 13px var(--mono);fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3px;pointer-events:none}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;border-radius:10px;padding:8px 11px;font-size:14px;line-height:1.35;white-space:nowrap;transform:translate(-50%,-115%);opacity:0;transition:opacity .1s;z-index:5}
 .tip.on{opacity:1}
 .legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:12px 4px 2px;font-size:14px}
@@ -121,7 +125,7 @@ p{margin:0 0 16px}
 .panel .stat b{font:800 26px/1 var(--mono)}
 .panel .stat small{display:block;color:var(--muted);font-size:13px}
 .panel .cmp{margin:12px 0 0;font-size:15px}
-.panel select{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);margin:4px 0 14px}
+.panel select{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin:4px 0 14px}
 .callouts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
 .callout{background:var(--card);border:2px solid #c9a227;border-radius:14px;padding:12px 14px}
 .callout b{display:block;font:800 30px/1.1 var(--mono)}
@@ -132,16 +136,16 @@ details.table summary{cursor:pointer;font-weight:700;padding:12px 0}
 table{border-collapse:collapse;width:100%;font-size:15px;margin:4px 0 14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
 td.n,th.n{text-align:right;font-family:var(--mono)}
-tr.hl td{background:#fff3c4}
+tr.hl td{background:var(--accent-soft)}
 .mapswitch{display:inline-flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;margin:0 0 10px}
 .mapswitch button{font:600 15px/1 var(--sans);border:0;background:transparent;color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;min-height:40px}
 .mapswitch button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.panel .stat.pov b{color:#263b63}
+.panel .stat.pov b{color:#b3d4fa}
 .pstats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 8px;max-width:560px}
 .pstat .pk{display:block;font:700 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 .pstat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .pstat b{display:block;font:800 40px/1.05 var(--mono);color:var(--accent)}
-.pstat.hi b{color:#17513d}
+.pstat.hi b{color:var(--red)}
 .pstat span{font-size:14px;color:var(--muted);line-height:1.4}
 .scatter-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 8px 6px;position:relative;max-width:760px}
 #scatter{display:block;width:100%;height:auto;overflow:visible}
@@ -163,15 +167,6 @@ tr.hl td{background:#fff3c4}
 .credit{display:block;font-size:12px;opacity:.85;margin-top:4px}
 .credit a{color:inherit}
 .photo-note{font-size:13.5px;line-height:1.45;margin:18px 0 0;max-width:62ch;opacity:.92}
-/* Home: full-width photo behind the claim */
-.hero-photo{position:relative;overflow:hidden;background:#141a17;color:#fff;display:flex;align-items:flex-end;min-height:min(84vh,680px)}
-.hero-photo .bg,.banner .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 55%)}
-.hero-photo::after,.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,16,14,.15) 0%,rgba(12,16,14,.45) 40%,rgba(12,16,14,.9) 100%);pointer-events:none}
-.hero-in{position:relative;z-index:1;padding-top:120px;padding-bottom:34px;width:100%}
-.hero-photo .kicker{color:rgba(255,255,255,.8)}
-.hero-photo .claim .content-text p{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
-.hero-photo .hook .content-text p{color:#fff;font-size:clamp(19px,2.2vw,23px);text-shadow:0 1px 12px rgba(0,0,0,.5)}
-.hero-photo .yw{color:var(--yellow-ink)}
 /* Home: the family photo beside the thesis */
 .argument-split{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:28px;align-items:center;margin-top:36px}
 .split-photo{margin:0}
@@ -179,22 +174,13 @@ tr.hl td{background:#fff3c4}
 .split-photo figcaption{font-size:14px;color:var(--muted);margin-top:10px;line-height:1.45}
 .argument-split .thesis-box{margin:0}
 /* Page headers with a photo behind the title */
-.banner{position:relative;overflow:hidden;border-radius:22px;background:#141a17;color:#fff;display:flex;align-items:flex-end;min-height:420px;margin:28px 0 10px}
-.banner.small{min-height:300px;margin-top:8px}
-.banner-in{position:relative;z-index:1;padding:28px 28px 22px;max-width:760px}
-.banner .kicker{color:rgba(255,255,255,.8)}
-.banner h1,.banner h2{color:#fff;margin-bottom:10px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
-.banner h2{margin-top:0}
-.banner .lede{color:#fff;margin:0}
 @media (max-width:700px){
   .argument-split{grid-template-columns:1fr;gap:18px}
   .split-photo img{aspect-ratio:4/3;object-position:50% 35%}
-  .banner{min-height:360px;border-radius:18px}.banner-in{padding:22px 18px 18px}
-  .hero-photo{min-height:min(88vh,620px)}.hero-in{padding-top:90px}
 }
 
 /* ---------- Game ---------- */
-.game-frame{display:block;width:100%;max-width:480px;height:860px;border:1px solid var(--line);border-radius:18px;background:#f3efe6;box-shadow:0 18px 40px -26px rgba(0,0,0,.45)}
+.game-frame{display:block;width:100%;max-width:480px;height:860px;border:1px solid var(--line);border-radius:18px;background:var(--bg);box-shadow:0 18px 40px -26px rgba(0,0,0,.45)}
 .game-layout{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start}
 .qr-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;max-width:320px}
 .qr-card .qr{background:#fff;border-radius:10px;padding:8px;display:inline-block;line-height:0}
@@ -235,3 +221,146 @@ tr.hl td{background:#fff3c4}
   .works li{padding-left:.35in;text-indent:-.35in}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* =====================================================================
+   Handwritten budget theme
+   ===================================================================== */
+body{transition:none}
+.nav a,.btn,.card .go,.cite,.credit,.photo-note,.legend,.site-footer,.panel,.mapswitch button{font-family:var(--sans)}
+.brand{font:400 34px/1 var(--hand);letter-spacing:0}
+.nav a[aria-current="page"]{background:var(--accent);color:var(--on-accent)}
+.nav a:hover{background:var(--line)}
+.nav a[aria-current="page"]:hover{background:var(--accent-deep);color:var(--on-accent)}
+.kicker,.thesis-box .kicker{font:400 27px/1.1 var(--hand);letter-spacing:0;text-transform:none;color:var(--accent)}
+h1,h2,h3{font-weight:600}
+.btn,.btn.go{background:var(--accent);color:var(--on-accent)}
+.btn:hover,.btn.go:hover{background:var(--accent-deep);color:var(--on-accent)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--muted)}
+.mapswitch button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.tip{background:#f3f5f8;color:#151a22}
+.skip{background:#f3f5f8;color:#151a22}
+.qr-card .qr{background:#fff}
+.wrap.section{margin-left:auto;margin-right:auto}
+
+/* Photos on the problem pages are drained of color; What Now shows them in full color */
+.split-photo img{filter:grayscale(.7) brightness(.82) contrast(1.05)}
+
+/* A sheet of lined notebook paper */
+.sheet,.argument-split .thesis-box{--ink:var(--sheet-ink);--muted:#3f4957;color:var(--ink);
+  background:linear-gradient(90deg,transparent 45px,#b4655f 45px 46px,transparent 46px),repeating-linear-gradient(var(--sheet) 0 35px,var(--sheet-line) 35px 36px);
+  border:0;border-radius:3px;padding:36px 32px 36px 66px;max-width:none;box-shadow:0 24px 50px -24px #000}
+.sheet a{color:var(--pen)}
+.argument-split .thesis-box .kicker{color:var(--redpen);margin-bottom:14px;line-height:36px}
+.argument-split .thesis-box .thesis .content-text p,.argument-split .thesis-box .thesis .content-text p:first-child{line-height:36px;margin-bottom:36px}
+.argument-split .thesis-box .thesis .content-text p:last-child{margin-bottom:0}
+
+/* Photo taped to the page */
+.split-photo{position:relative;background:#d8dce2;padding:12px 12px 14px;transform:rotate(-1.6deg);box-shadow:0 24px 50px -24px #000}
+.split-photo img{border-radius:0;box-shadow:none}
+.split-photo figcaption{color:#39424f;padding:0 4px}
+.split-photo figcaption a{color:inherit}
+.split-photo::before{content:"";position:absolute;top:-13px;left:50%;width:112px;height:28px;margin-left:-56px;background:rgba(233,205,130,.55);transform:rotate(2deg);z-index:1}
+
+/* The monthly budget, written by hand */
+.budget{max-width:660px;margin:44px auto 8px}
+.budget h2,.budget ul{font-family:var(--hand);font-weight:400;letter-spacing:0;color:var(--pen)}
+.budget h2{font-size:44px;line-height:36px;margin:0 0 36px}
+.budget ul{list-style:none;margin:0;padding:0;font-size:34px;line-height:36px}
+.budget li{display:flex;justify-content:space-between;gap:16px;position:relative}
+.budget li b{font-weight:400;white-space:nowrap}
+.budget li.paid::before,.budget li.help::before{content:"✓";position:absolute;left:-54px;width:24px;text-align:center;font-family:var(--sans);font-size:20px}
+.budget li.sum{margin-top:36px}
+.budget li.cut{color:var(--redpen)}
+.budget li.cut span{position:relative}
+.budget li.cut span::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:3px;background:var(--redpen);transform:rotate(-2deg);border-radius:2px}
+.budget li.help{color:#1a6b3a}
+.budget li.food{color:var(--sheet-ink);background:#ffe570;margin:0 -8px;padding:0 8px}
+.budget li.food::before{left:-46px;color:#1a6b3a}
+.budget .cite{margin-top:36px;line-height:1.45}
+
+/* Statistics as index cards with the number in red pen */
+.stat-tile{background:var(--sheet);color:var(--sheet-ink);border-radius:3px;border-top:0;padding:20px 22px;box-shadow:0 18px 40px -24px #000}
+.stat-tile b{font:400 clamp(70px,9vw,96px)/.85 var(--hand);letter-spacing:0;color:var(--redpen)}
+.stat-tile p{font-size:18px;line-height:1.45}
+.stat-tile .cite{color:#3f4957}
+
+/* The way out: the What Now link is the one lit card on the home page */
+.card.hope-card{background:#fff;border-color:#ffe08a;color:#151a22;box-shadow:0 0 60px -8px rgba(255,214,102,.55)}
+.card.hope-card p{color:#46505d}
+.card.hope-card .go{color:#0b568f}
+.card.hope-card .ico{background:#fff0b8;color:#6a4a00}
+
+/* ---------- What Now: daylight ---------- */
+body[data-page="what-now"]{
+  --bg:#fff; --card:#fff; --ink:#151d28; --muted:#4a5563; --line:#cfdcea;
+  --accent:#0b568f; --accent-deep:#083f6a; --accent-soft:#fff0b8; --on-accent:#fff;
+  --sheet:#fff; --sheet-line:#c5daf0; --pen:#12488f;
+  background:linear-gradient(#11151c 0,#33455f 130px,#7fa3c6 340px,#cfe3f5 540px,#fff 860px) no-repeat #fff}
+body[data-page="what-now"] .site-header{--card:#11151c;--ink:#e4e8ee;--line:#343d4a;--accent:#e9bd55;--accent-deep:#f0cd78;--on-accent:#17120a}
+body[data-page="what-now"] .sheet{box-shadow:0 20px 44px -26px rgba(30,70,120,.6);outline:1px solid #dbe6f1}
+body[data-page="what-now"] .content-card{border-left:5px solid #f2c230;box-shadow:0 14px 30px -24px rgba(30,70,120,.6)}
+
+.home-game,.game-layout{grid-template-columns:minmax(0,480px) minmax(0,1fr)}
+.legend .hlk{background:transparent}
+html{color-scheme:dark}
+html:has(body[data-page="what-now"]){color-scheme:light}
+.game-frame{color-scheme:dark}
+@media (max-width:860px){.home-game,.game-layout{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){
+  .sheet,.argument-split .thesis-box{padding:30px 18px 30px 52px;background:linear-gradient(90deg,transparent 37px,#b4655f 37px 38px,transparent 38px),repeating-linear-gradient(var(--sheet) 0 35px,var(--sheet-line) 35px 36px)}
+  .budget ul{font-size:28px}
+  .budget h2{font-size:36px}
+  .budget li.paid::before,.budget li.help::before{left:-42px}
+  .budget li.food::before{left:-34px}
+  .brand{font-size:31px}
+}
+
+/* ---------- Photos ---------- */
+.split-photo.tilt-right{transform:rotate(1.4deg)}
+.budget-split{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr);gap:34px;align-items:center;margin-top:44px;margin-bottom:34px}
+.budget-split .budget{margin:0;max-width:none}
+.content-card.has-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin:0 0 14px}
+.card-note{font:13.5px/1.45 var(--sans);color:var(--muted);margin-top:12px}
+/* Tall photos sit beside the title on wide screens, so the whole subject shows */
+@media (min-width:861px){
+}
+@media (max-width:860px){.budget-split{grid-template-columns:minmax(0,1fr)}.budget-split .split-photo img{aspect-ratio:4/3}}
+/* On phones the header photo sits above the text, so nothing covers its subject */
+@media (max-width:860px){
+}
+
+/* Words on one side, a taped photo on the other. Text never sits on a photo. */
+.side-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:48px;align-items:center}
+.side-photo .split-photo img{aspect-ratio:1/1}
+.side-photo .split-photo.wide img{aspect-ratio:4/3;object-position:50% 45%}
+.side-photo:has(.wide){grid-template-columns:minmax(0,1fr) minmax(0,400px)}
+.hero-split{padding-top:56px;padding-bottom:20px}
+.hero-split .split-photo img{object-position:50% 72%}
+.hero-split .hook .content-text p{font-size:clamp(19px,2.2vw,23px)}
+@media (max-width:860px){
+  .side-photo,.side-photo:has(.wide){grid-template-columns:minmax(0,1fr);gap:26px}
+  .side-photo .split-photo{max-width:340px;margin:0 auto}
+  .side-photo .split-photo img{aspect-ratio:4/3}
+  .hero-split{padding-top:30px}
+}
+.side-photo .kicker+h2{margin-top:4px}
+@media (max-width:700px){.argument-split .split-photo{order:2;max-width:340px;margin:14px auto 0}.budget-split .split-photo{max-width:340px;margin:0 auto}}
+
+/* What Now: words on the left, photo on the right with its caption and credit underneath */
+.photo-banner{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:32px;align-items:center;background:var(--card);border-radius:22px;padding:22px;margin:28px 0 14px;box-shadow:0 18px 40px -30px rgba(30,70,120,.6)}
+.photo-banner .words{padding-left:10px}
+.photo-banner h1,.photo-banner h2{margin:0 0 10px}
+.photo-banner p:last-child{margin-bottom:0}
+.photo-banner figure{margin:0}
+.photo-banner img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
+.photo-banner figcaption{font:13.5px/1.45 var(--sans);color:var(--muted);margin-top:8px}
+.card-note{margin:0 0 14px}
+.content-card.has-photo img{margin-bottom:8px}
+.split-photo .credit,.photo-banner .credit,.card-note .credit{display:block;font-size:11.5px;line-height:1.4;margin-top:2px}
+@media (max-width:860px){.photo-banner{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px}.photo-banner .words{padding-left:0}}
+
+/* Home: words on the left, the game on the right */
+.home-game{grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:40px;align-items:center;margin-top:34px}
+.home-game h2{margin:0 0 10px}
+@media (max-width:860px){.home-game{grid-template-columns:minmax(0,1fr);gap:20px}}
+@media (max-width:480px){.nav{flex-wrap:nowrap;justify-content:space-between;gap:0}.nav a{padding:7px clamp(5px,2.1vw,10px);font-size:clamp(12.5px,3.6vw,14px);white-space:nowrap}}

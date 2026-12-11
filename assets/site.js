@@ -56,7 +56,9 @@
         if (items.every((i) => cardRe.test(i))) {
           return `<div class="content-cards">${items.map((i) => {
             const m = i.match(cardRe);
-            return `<div class="content-card"><h3>${inline(m[1].replace(/:$/, ""))}</h3>${m[2] ? `<p>${inline(m[2])}</p>` : ""}</div>`;
+            const photo = (window.CARD_PHOTOS || {})[m[1].replace(/:$/, "")];
+            const img = photo ? `<img src="${ROOT}${photo.src}" alt="${esc(photo.alt)}" style="object-position:${photo.pos}">` : "";
+            return `<div class="content-card${photo ? " has-photo" : ""}">${img}${photo ? `<div class="card-note">${photo.note}</div>` : ""}<h3>${inline(m[1].replace(/:$/, ""))}</h3>${m[2] ? `<p>${inline(m[2])}</p>` : ""}</div>`;
           }).join("")}</div>`;
         }
         return `<ul class="content-list">${items.map((i) => `<li>${inline(i)}</li>`).join("")}</ul>`;

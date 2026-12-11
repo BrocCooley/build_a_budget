@@ -7,12 +7,12 @@
   const $ = (id) => document.getElementById(id);
   const HIGHLIGHT = ["MN"];
 
-  // Two single-hue sequential scales, same cut points: green = food insecurity, blue = poverty
+  // Two single-hue sequential scales for a dark page, same cut points: brighter = higher. Red = food insecurity, blue = poverty
   const CUTS = [10, 12, 14, 16, Infinity];
   const LABELS = ["Under 10%", "10–11.9%", "12–13.9%", "14–15.9%", "16% or more"];
   const RAMPS = {
-    food: ["#e2efe7", "#b3d6c3", "#79b498", "#3e8a6b", "#17513d"],
-    pov: ["#e4e9f3", "#b9c6df", "#8499c2", "#4f6a9c", "#263b63"]
+    food: ["#3a2e38", "#613841", "#92433f", "#c7523f", "#ff7a5c"],
+    pov: ["#263247", "#345078", "#4a73aa", "#709fd6", "#b3d4fa"]
   };
   const colorFor = (v, mode) => RAMPS[mode][CUTS.findIndex((c) => v < c)];
 
@@ -75,8 +75,8 @@
       + `<span><i class="hlk"></i>Minnesota</span>`
       + `<span class="muted">U.S.: ${(mode === "pov" ? US_POV : US.food_insecure_pct).toFixed(1)}%</span>`;
     $("mapCite").innerHTML = mode === "pov"
-      ? "Data: (U.S. Census Bureau SAIPE, via FRED, 2025). Percent of people of all ages below the poverty line, 3-year average, 2022–2024. Boundaries: (U.S. Census Bureau, 2017)."
-      : "Data: (USDA ERS, 2025). State figures are 3-year averages, 2022–2024. Boundaries: (U.S. Census Bureau, 2017).";
+      ? "Colors show the percentage of people of all ages who were below the poverty line, as a 3-year average for 2022–2024. Data: (U.S. Census Bureau SAIPE, via FRED, 2025). Boundaries: (U.S. Census Bureau, 2017)."
+      : "Colors show the percentage of households that were food insecure, as a 3-year average for 2022–2024. Data: (USDA ERS, 2025). Boundaries: (U.S. Census Bureau, 2017).";
     svg.setAttribute("aria-label", mode === "pov"
       ? "Map of U.S. states colored by poverty rate. Each state can be focused with the Tab key."
       : "Map of U.S. states colored by food insecurity rate. Each state can be focused with the Tab key.");

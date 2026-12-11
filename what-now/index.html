@@ -4,50 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Now · {site}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body data-root="../" data-page="what-now">
 <header id="site-header"></header>
 
 <main id="main" class="wrap">
-  <div class="banner" style="--pos:50% 55%">
-    <img class="bg" src="../assets/img/wic-checkout.jpg" alt="At a grocery store checkout, a shopper holds her WIC benefits card and a receipt showing her remaining WIC balance." width="1280" height="854">
-    <div class="banner-in">
+  <div class="photo-banner">
+    <div class="words">
       <p class="kicker">What Now</p>
       <h1>What could change</h1>
-      <p class="photo-note">A WIC shopper checks her remaining benefits on her receipt at the register in Seattle.<span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:WIC,_Seattle,_Washington_(20241113-USDA-FNS-UNK-0055).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></p>
     </div>
+    <figure><img src="../assets/img/dad-daughter-meal.jpg" alt="A father helps his young child eat at a dinner table covered with plates of food." width="1280" height="854">
+      <figcaption>A father helps his child eat dinner. The photo is from a USDA series about WIC families.<span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:2024_U.S._Department_of_Agriculture_(USDA)_Food_and_Nutrition_Service%E2%80%99s_(FNS)_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_family_in_everyday_environments_-_30.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></figcaption></figure>
   </div>
 
   <section>
-    <h2 style="margin-top:8px">What should change?</h2>
+    <h2 style="margin-top:34px">What should change?</h2>
     <div data-content="solutions"></div>
   </section>
 
-  <section class="section" aria-labelledby="local">
-    <div class="banner small" style="--pos:50% 44%">
-      <img class="bg" src="../assets/img/food-pantry-volunteers.jpg" alt="Volunteers pack bags of groceries on carts and a folding table inside a food pantry with stocked shelves behind them." width="1280" height="1700" loading="lazy">
-      <div class="banner-in">
-        <h2 id="local">Where can people get help now?</h2>
-        <p class="photo-note">Volunteers pack groceries at a food pantry in Peru, Illinois. In the game, a food shelf cuts skipped meals but doesn't end them.<span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:20261016-USDA-RD-IL-B_J-1002_(55635009605).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></p>
-      </div>
+  <section class="section" aria-labelledby="budgetTitle">
+    <div class="sheet budget">
+      <h2 id="budgetTitle">The same month, with SNAP and WIC</h2>
+      <ul>
+        <li><span>Take-home pay</span><b>$2,608</b></li>
+        <li class="paid"><span>Rent</span><b>−1,405</b></li>
+        <li class="paid"><span>Daycare</span><b>−748</b></li>
+        <li class="paid"><span>Bus</span><b>−43</b></li>
+        <li class="paid"><span>Phone, soap, clothes, insurance</span><b>−267</b></li>
+        <li class="sum"><span>Left for food</span><b>$145</b></li>
+        <li class="help"><span>SNAP</span><b>+396</b></li>
+        <li class="help"><span>WIC</span><b>+65</b></li>
+        <li class="paid food"><span>Groceries</span><b>$487</b></li>
+      </ul>
+      <span class="cite">Same pay and bills as the budget on the home page. Sources are on the <a href="../works-cited/">Works Cited</a> page.</span>
     </div>
-    <p class="muted prose">Food help in and around Fargo-Moorhead, Minneapolis, and NDSU. Hours and eligibility change, so check each site or call before you go. Links checked November 2026.</p>
+  </section>
+
+  <section class="section" aria-labelledby="local">
+    <div class="photo-banner">
+      <div class="words">
+        <h2 id="local">Where can people get help now?</h2>
+        <p>In the game, a food shelf cuts skipped meals but doesn't end them.</p>
+      </div>
+      <figure><img src="../assets/img/food-pantry-bags.jpg" alt="A person packs brown paper bags of groceries in front of food pantry shelves stocked with cans, jars, and boxes." width="1280" height="807">
+        <figcaption>A worker packs bags of groceries at a food pantry.<span class="credit">Photo: Aaron Doucett, <a href="https://unsplash.com/photos/woman-in-green-long-sleeve-shirt-standing-in-front-of-clear-glass-jars-HkbeLxOJlqk" target="_blank" rel="noopener">Unsplash</a>, <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a></span></figcaption></figure>
+    </div>
+    <p class="muted prose">These groups offer food help in Fargo-Moorhead, in Minneapolis, and at NDSU. Hours and eligibility change, so check each site or call before you go. Links were last checked in November 2026.</p>
 
     <div class="res-grid">
       <div class="res-col">
         <h3>Fargo-Moorhead</h3>
         <div class="res">
           <a href="https://greatplainsfoodbank.org/get-help/partner-food-pantries/" target="_blank" rel="noopener">Great Plains Food Bank: partner food pantries</a>
-          <p>The region's food bank. Its Get Help pages list partner pantries and meal sites.</p>
+          <p>This is the region's food bank. Its Get Help pages list partner pantries and meal sites.</p>
         </div>
         <div class="res">
           <a href="https://emergencyfoodpantry.com/" target="_blank" rel="noopener">Emergency Food Pantry</a>
-          <p>Food pantry at 1101 4th Ave. N., Fargo.</p>
+          <p>This food pantry is at 1101 4th Ave. N., Fargo.</p>
         </div>
         <div class="res">
           <a href="https://www.churches-united.org/nutritious-food" target="_blank" rel="noopener">Dorothy Day Food Pantry (Churches United)</a>
-          <p>Food pantry in Moorhead. The page lists current hours and needed items.</p>
+          <p>This food pantry is in Moorhead. Its page lists current hours and needed items.</p>
         </div>
         <div class="res">
           <a href="https://myfirstlink.org/" target="_blank" rel="noopener">FirstLink 2-1-1</a>
@@ -63,11 +85,11 @@
         </div>
         <div class="res">
           <a href="https://www.2harvest.org/get-help" target="_blank" rel="noopener">Second Harvest Heartland: find food</a>
-          <p>Food resource map for food shelves near you, plus help applying for SNAP.</p>
+          <p>This site has a map of food shelves near you and offers help applying for SNAP.</p>
         </div>
         <div class="res">
           <a href="https://www.minneapolismn.gov/government/programs-initiatives/homegrown/food-resources/" target="_blank" rel="noopener">City of Minneapolis: food resources</a>
-          <p>The city's list and map of food shelves and meal programs.</p>
+          <p>The city lists and maps food shelves and meal programs.</p>
         </div>
       </div>
 
@@ -75,19 +97,19 @@
         <h3>NDSU</h3>
         <div class="res">
           <a href="https://www.ndsu.edu/deanofstudents/basicneeds/food/goodsfortheherd" target="_blank" rel="noopener">Goods for the Herd Food Pantry</a>
-          <p>Campus food pantry for NDSU students. Appointments are required after completing the annual intake form.</p>
+          <p>This campus food pantry serves NDSU students. Students complete a yearly intake form and then make an appointment.</p>
         </div>
         <div class="res">
           <a href="https://www.ndsu.edu/deanofstudents/basicneeds/food/little_free_pantry" target="_blank" rel="noopener">NDSU Little Free Pantry</a>
-          <p>Two take-what-you-need pantries on campus (Memorial Union and Barry Hall). No application needed.</p>
+          <p>NDSU has two take-what-you-need pantries on campus, in the Memorial Union and Barry Hall. You do not need to apply.</p>
         </div>
         <div class="res">
           <a href="https://www.ndsu.edu/deanofstudents/basicneeds/food" target="_blank" rel="noopener">NDSU Dean of Students: food resources</a>
-          <p>NDSU's overview of campus food help.</p>
+          <p>This page gives an overview of food help on campus.</p>
         </div>
         <div class="res">
           <a href="https://www.ndsu.edu/dining/services/food-and-financial-resources" target="_blank" rel="noopener">NDSU Dining: food and financial resources</a>
-          <p>Dining Services' list of meal and money help for students.</p>
+          <p>Dining Services lists meal and money help for students.</p>
         </div>
       </div>
     </div>
@@ -97,6 +119,21 @@
 <footer id="site-footer"></footer>
 <script src="../site-config.js"></script>
 <script src="../content.js"></script>
+<script>
+  // Photos for the solution cards. Each key must match a card's bold name in content.js;
+  // a card without a match just shows without a photo.
+  window.CARD_PHOTOS = {
+    "SNAP and WIC": { src: "assets/img/produce-prices.jpg", pos: "50% 35%",
+      alt: "A shopper with a basket picks up an apple next to a posted list of fruit and vegetable prices.",
+      note: `A WIC shopper picks out produce in Washington, D.C. <span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:FNS_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_%E2%80%93_Washington_D_C_(20250110-USDA-FNS-UNK-103).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span>` },
+    "A monthly Child Tax Credit": { src: "assets/img/parent-and-child.jpg", pos: "50% 30%",
+      alt: "A mother holds her toddler on her hip while she cooks at a kitchen counter.",
+      note: `A parent cooks with her toddler. <span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:2024_U.S._Department_of_Agriculture_(USDA)_Food_and_Nutrition_Service%E2%80%99s_(FNS)_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_family_in_everyday_environments_-_27.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span>` },
+    "Child care help": { src: "assets/img/child-care-lunch.jpg", pos: "50% 50%",
+      alt: "Young children eat fruit and cereal at a table in a child care center.",
+      note: `Children eat at a child care center in Virginia, 2006. <span class="credit">Photo: Ken Hammond, USDA, <a href="https://commons.wikimedia.org/wiki/File:United_States_children_eating_at_day_care.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></span>` }
+  };
+</script>
 <script src="../assets/site.js"></script>
 </body>
 </html>

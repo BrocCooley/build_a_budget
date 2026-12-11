@@ -10,31 +10,56 @@
 <meta property="og:description" content="Live a year on a cashier's paycheck in a budgeting game, explore food insecurity by state, and find local food resources.">
 <meta property="og:url" content="https://broccooley.github.io/build_a_budget/">
 <meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body data-root="" data-page="home">
 <header id="site-header"></header>
 
 <main id="main">
-  <section class="hero-photo" aria-labelledby="claimHead">
-    <img class="bg" src="assets/img/food-pantry-line.jpg" alt="A long line of cars waiting along a street to turn in at a sign that reads Food Pantry Entrance." width="1280" height="960">
-    <div class="wrap hero-in">
+  <section class="wrap side-photo hero-split" aria-labelledby="claimHead">
+    <div>
       <p class="kicker" data-site-title>Food Insecurity in the U.S.</p>
       <div class="claim" id="claimHead" role="heading" aria-level="1" data-content="home_claim"></div>
       <div class="hook" data-content="home_hook"></div>
-      <p class="photo-note">Cars line up outside a food pantry. Minnesotans made a record 9 million food shelf visits in 2025 (MPR News, 2026).<span class="credit">Photo: Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Food_pantry_car_line.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a></span></p>
     </div>
+    <figure class="split-photo tilt-right">
+      <img src="assets/img/empty-fridge.jpg" alt="An open refrigerator with bare shelves, holding only a jug of water and a box of baking soda." width="1200" height="1600">
+      <figcaption>A nearly empty refrigerator.<span class="credit">Photo: Aude, <a href="https://commons.wikimedia.org/wiki/File:Empty_refrigerator.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></span></figcaption>
+    </figure>
   </section>
 
   <section class="wrap argument-split" aria-label="The argument">
     <figure class="split-photo">
-      <img src="assets/img/parent-and-child.jpg" alt="A mother holds her toddler on her hip while she cooks at a kitchen counter." width="1280" height="1919">
-      <figcaption>A parent cooks while holding her toddler. The game follows a family like this: one parent and a young child.<span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:2024_U.S._Department_of_Agriculture_(USDA)_Food_and_Nutrition_Service%E2%80%99s_(FNS)_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_family_in_everyday_environments_-_27.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></figcaption>
+      <img src="assets/img/parent-child-shopping.jpg" style="object-position:45% 50%" alt="A woman in a winter coat looks at grocery shelves with a basket on her arm while a young child stands close behind her." width="1280" height="1189">
+      <figcaption>A shopper and a child at a grocery store in Washington, D.C.<span class="credit">Photo: U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:FNS_Special_Supplemental_Nutrition_Program_for_Women,_Infants,_and_Children_(WIC)_%E2%80%93_Washington_D_C_(20250110-USDA-FNS-UNK-037).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, public domain</span></figcaption>
     </figure>
     <div class="thesis-box">
       <span class="kicker">The argument</span>
       <div class="thesis" data-content="home_thesis"></div>
     </div>
+  </section>
+
+  <section class="wrap budget-split" aria-labelledby="budgetTitle">
+    <div class="sheet budget">
+      <h2 id="budgetTitle">This month</h2>
+      <ul>
+        <li><span>Take-home pay</span><b>$2,608</b></li>
+        <li class="paid"><span>Rent</span><b>−1,405</b></li>
+        <li class="paid"><span>Daycare</span><b>−748</b></li>
+        <li class="paid"><span>Bus</span><b>−43</b></li>
+        <li class="paid"><span>Phone, soap, clothes, insurance</span><b>−267</b></li>
+        <li class="sum"><span>Left for food</span><b>$145</b></li>
+        <li class="cut"><span>Groceries</span><b>need $487</b></li>
+      </ul>
+      <span class="cite">This is one month in the game with the cheapest rent, daycare, and ride to work. Sources are on the <a href="works-cited/">Works Cited</a> page.</span>
+    </div>
+    <figure class="split-photo tilt-right">
+      <img src="assets/img/rental-office.jpg" style="object-position:72% 50%" alt="A brick apartment building in winter with a sign that reads Stevens Community Apartments, Rental Information Center." width="1280" height="960" loading="lazy">
+      <figcaption>An apartment rental office in Minneapolis. In the game, the cheapest rent takes 54% of take-home pay.<span class="credit">Photo: Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:Stevens_Community_Associates_Apartments_Rental_Office,_Minneapolis_(49215646393).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></span></figcaption>
+    </figure>
   </section>
 
   <section class="wrap" aria-label="Key statistics">
@@ -58,14 +83,14 @@
   </section>
 
   <section class="wrap section" aria-labelledby="play">
-    <h2 id="play" style="margin-top:20px">Can you make the food last a year?</h2>
-    <p class="muted prose">Play as a single parent working full time as a cashier: set up your budget, then live a year of it. Emergencies happen at real-world odds. About 5 minutes.</p>
     <div class="home-game">
-      <iframe class="game-frame" src="game/play/" title="Build a Budget game"></iframe>
       <div>
+        <h2 id="play">Can you make the food last a year?</h2>
+        <p class="muted prose">Play as a single parent working full time as a cashier: set up your budget, then live a year of it. Emergencies happen at real-world odds. It takes about 5 minutes.</p>
         <p style="margin:0 0 6px"><a href="game/play/">Open the game full screen</a></p>
         <span class="cite">Game data sources are listed on the <a href="works-cited/">Works Cited</a> page.</span>
       </div>
+      <iframe class="game-frame" src="game/play/" title="Build a Budget game"></iframe>
     </div>
   </section>
 
@@ -75,13 +100,13 @@
       <a class="card" href="map/">
         <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span>
         <h3>Map</h3>
-        <p>Food insecurity and poverty in every state, 2022–2024 average. Hover or tap a state to see its numbers.</p>
+        <p>See how common food insecurity and poverty are in every state.</p>
         <span class="go">Open the map →</span>
       </a>
-      <a class="card" href="what-now/">
+      <a class="card hope-card" href="what-now/">
         <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         <h3>What Now</h3>
-        <p>What could change, plus food resources in Fargo-Moorhead, Minneapolis, and at NDSU.</p>
+        <p>See what could change and where to find food help in Fargo-Moorhead, in Minneapolis, and at NDSU.</p>
         <span class="go">See what's next →</span>
       </a>
     </div>
