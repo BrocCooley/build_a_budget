@@ -8,7 +8,7 @@ Static site (HTML/CSS/JS, no build step) for a multimodal argument on food insec
 | Map | `map/` (data in `data/states.json`, shapes in `data/us-states.json`) |
 | Game page | `game/` (embeds the game and shows a QR code) |
 | The game itself (unchanged) | `game/play/index.html` |
-| What Now | `what-now/` |
+| Solutions | `what-now/` |
 | Works Cited | `works-cited/` (entries in `assets/works-cited.js`) |
 
 ## Preview it on your computer

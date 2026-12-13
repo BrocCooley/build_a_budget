@@ -1,5 +1,5 @@
 /* Shared site styles. Theme: a handwritten budget.
-   The problem pages are dark, like doing the bills at night. The What Now page (the hope) is in daylight.
+   The problem pages are dark, like doing the bills at night. The Solutions page (the hope) is in daylight.
    Handwriting is for short notes and numbers only; the writing itself is set in Newsreader. */
 :root{
   --bg:#11151c; --card:#1b212b; --ink:#e4e8ee; --muted:#a5aebb; --line:#343d4a;
@@ -195,7 +195,7 @@ tr.hl td{background:var(--accent-soft)}
 .home-game{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
 @media (max-width:860px){.home-game{grid-template-columns:1fr}}
 
-/* ---------- What Now ---------- */
+/* ---------- Solutions ---------- */
 .res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .res-col h3{font-size:20px;margin:0 0 10px}
 .res{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 12px}
@@ -242,7 +242,7 @@ h1,h2,h3{font-weight:600}
 .qr-card .qr{background:#fff}
 .wrap.section{margin-left:auto;margin-right:auto}
 
-/* Photos on the problem pages are drained of color; What Now shows them in full color */
+/* Photos on the problem pages are drained of color; Solutions shows them in full color */
 .split-photo img{filter:grayscale(.7) brightness(.82) contrast(1.05)}
 
 /* A sheet of lined notebook paper */
@@ -284,13 +284,13 @@ h1,h2,h3{font-weight:600}
 .stat-tile p{font-size:18px;line-height:1.45}
 .stat-tile .cite{color:#3f4957}
 
-/* The way out: the What Now link is the one lit card on the home page */
+/* The way out: the Solutions link is the one lit card on the home page */
 .card.hope-card{background:#fff;border-color:#ffe08a;color:#151a22;box-shadow:0 0 60px -8px rgba(255,214,102,.55)}
 .card.hope-card p{color:#46505d}
 .card.hope-card .go{color:#0b568f}
 .card.hope-card .ico{background:#fff0b8;color:#6a4a00}
 
-/* ---------- What Now: daylight ---------- */
+/* ---------- Solutions: daylight ---------- */
 body[data-page="what-now"]{
   --bg:#fff; --card:#fff; --ink:#151d28; --muted:#4a5563; --line:#cfdcea;
   --accent:#0b568f; --accent-deep:#083f6a; --accent-soft:#fff0b8; --on-accent:#fff;
@@ -346,7 +346,7 @@ html:has(body[data-page="what-now"]){color-scheme:light}
 .side-photo .kicker+h2{margin-top:4px}
 @media (max-width:700px){.argument-split .split-photo{order:2;max-width:340px;margin:14px auto 0}.budget-split .split-photo{max-width:340px;margin:0 auto}}
 
-/* What Now: words on the left, photo on the right with its caption and credit underneath */
+/* Solutions: words on the left, photo on the right with its caption and credit underneath */
 .photo-banner{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:32px;align-items:center;background:var(--card);border-radius:22px;padding:22px;margin:28px 0 14px;box-shadow:0 18px 40px -30px rgba(30,70,120,.6)}
 .photo-banner .words{padding-left:10px}
 .photo-banner h1,.photo-banner h2{margin:0 0 10px}

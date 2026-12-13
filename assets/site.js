@@ -17,7 +17,7 @@
     ["home", "Home", ""],
     ["map", "Map", "map/"],
     ["game", "Game", "game/"],
-    ["what-now", "What Now", "what-now/"],
+    ["what-now", "Solutions", "what-now/"],
     ["works-cited", "Works Cited", "works-cited/"]
   ];
   const title = C.site_title && !/^TODO:/i.test(C.site_title) ? C.site_title : "Food Insecurity in the U.S.";
